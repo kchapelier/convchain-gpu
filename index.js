@@ -189,7 +189,7 @@ function processWeights (context, sample, sampleWidth, sampleHeight, n) {
 
   for (let y = 0; y < sampleHeight; y++) {
     for (let x = 0; x < sampleWidth; x++) {
-      const p0 = pattern(function (dx, dy) { return sample[((x + dx) % sampleWidth) + ((y + dy) % sampleHeight) * sampleWidth]; });
+      const p0 = pattern(function (dx, dy) { return sample[((x + dx) % sampleWidth) + ((y + dy) % sampleHeight) * sampleHeight]; });
       const p1 = rotate(p0);
       const p2 = rotate(p1);
       const p3 = rotate(p2);
